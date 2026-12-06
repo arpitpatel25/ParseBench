@@ -65,7 +65,7 @@ _Top 10 by Overall score. For the full sortable, filterable leaderboard, see [pa
 | 2 | LlamaParse (Agentic) | Document Parsers | 88.48 | 90.16 | 93.72 | 91.65 | 77.46 | 89.36 | 88.53 | 1.25¢ |
 | 3 | Reducto (r-1) | Document Parsers | 87.82 | 88.88 | 92.69 | 91.08 | 78.65 | 89.94 | 85.69 | 1.00¢ |
 | 4 | Claude Opus 5.5 | Vision Models | 87.55 | 92.95 | 89.40 | 94.23 | 74.24 | 89.17 | 85.29 | 6.49¢ |
-| 5 | LlamaParse (Cost Effective) | Document Parsers | 86.63 | 88.35 | 93.28 | 89.01 | 73.14 | 87.81 | 88.15 | 0.38¢ |
+| 5 | LlamaParse (Cost Effective) | Document Parsers | 86.62 | 88.35 | 93.28 | 89.01 | 73.14 | 87.81 | 88.15 | 0.38¢ |
 | 6 | Gemini 4 argon (low) | Vision Models | 85.74 | 89.87 | 89.24 | 92.88 | 68.22 | 89.75 | 84.46 | 2.68¢ |
 | 7 | OCRia-1 | Open Weight | 85.59 | 88.04 | 91.61 | 86.31 | 77.66 | 85.96 | 83.98 | — |
 | 8 | Reducto | Document Parsers | 85.29 | 81.83 | 82.55 | 85.13 | 89.47 | 85.80 | 86.96 | 3.00¢ |
@@ -86,7 +86,7 @@ _Top 10 by Overall score. For the full sortable, filterable leaderboard, see [pa
 | 2 | OCRia-1 | VLM - Open Weight | 84.65 | 91.80 | 82.47 | 90.27 | 85.50 | 73.23 | — |
 | 3 | LlamaParse Agentic | LlamaParse | 82.83 | 90.90 | 81.20 | 87.84 | 84.81 | 69.42 | 1.25¢ |
 | 4 | Pulse Ultra 2 † | Commercial - Startup APIs | 81.60 | 90.35 | 89.70 | 87.63 | 73.97 | 66.35 | 1.50¢ |
-| 5 | Upstage Document Parse 2 (Enhanced) | VLM - Proprietary | 80.64 | 89.48 | 77.50 | 87.68 | 76.68 | 71.84 | 3.00¢ |
+| 5 | Upstage Document Parse 2 (Enhanced) | VLM - Proprietary | 80.63 | 89.48 | 77.50 | 87.67 | 76.68 | 71.84 | 3.00¢ |
 | 6 | anyformat (Standard) | Commercial - Startup APIs | 80.05 | 86.84 | 85.01 | 86.39 | 79.25 | 62.74 | 4.30¢ |
 | 7 | KDL-Frontier-Parser-nano-v2 | VLM - Open Weight | 79.03 | 86.19 | 69.14 | 87.59 | 76.91 | 75.33 | — |
 | 8 | Anthropic Opus 5.5 (Effort High) | VLM - Proprietary | 78.80 | 94.26 | 70.89 | 91.25 | 77.06 | 60.56 | 6.13¢ |
